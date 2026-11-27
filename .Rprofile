@@ -1,0 +1,44 @@
+source("renv/activate.R")
+
+# Pacotes ----------------------------------------------------------------
+
+pacotes = c(
+  "conflicted",
+  "targets",
+  "tidyverse",
+  "fredr",
+  "rbcb",
+  "sidrar",
+  "GetBCBData",
+  "ipeadatar",
+  "rb3",
+  "bizdays",
+  "jsonlite",
+  "zoo",
+  "slider",
+  "sandwich",
+  "lmtest",
+  "car",
+  "strucchange"
+)
+
+# Carregar cada pacote --------------------------------------------------
+
+lapply(pacotes, library, character.only = TRUE)
+
+rm(pacotes)
+
+# Conflitos -------------------------------------------------------------
+
+conflict_prefer("filter", "dplyr")
+conflict_prefer("lag", "dplyr")
+conflict_prefer("select", "dplyr")
+
+# Seja bem-vindo! -------------------------------------------------------
+
+message(paste(
+  "Conflitos resolvidos.",
+  "Ambiente pronto.",
+  "Bem-vindo ao projeto 'cambio-decomp'!",
+  sep = " "
+))

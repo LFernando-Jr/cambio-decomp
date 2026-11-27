@@ -1,0 +1,13 @@
+# cache e saídas (regeneráveis)
+_targets/
+data/
+output/
+
+# segredos
+.Renviron
+
+# R / RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
